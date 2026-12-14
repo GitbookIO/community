@@ -1,11 +1,11 @@
 # Welcome to GitBook's community contributing guide
 
-Thank you for investing your time in contributing to our community! Please make sure to read our [Code of Conduct](./CODE_OF_CONDUCT.md) to keep our community approachable and respectable.
+Thank you for investing your time in contributing to our community! Please read our [Code of Conduct](./CODE_OF_CONDUCT.md) to keep our community approachable and respectful.
 
 ## Posting in our community discussions
 
-We have different categories in our discussion forum for different parts of our community. Whenever interacting or posting in our forum, please be mindful and respectful of our broader community.
+We have different categories in [GitBook Discussions](https://github.com/orgs/GitbookIO/discussions) for different kinds of posts. See the [README](../README.md) for where to post what. Whenever you post, please be mindful and respectful of the wider community.
 
-Before posting, please search through previous discussions held to see if your topic has already been talked about. Who knows-Your question might already have an answer!
+Before posting, search through previous discussions to see if your topic has already been covered. Your question might already have an answer!
 
-Lastly, if you're looking for support or have an issue, make sure to send us an email at [support@gitbook.com](mailto:support@gitbook.com) to get help the fastest. Head over to [Support](./SUPPORT.md) to learn more.
+If you need help with your account or a specific issue, [contact our support team](https://gitbook.com/docs/help/contact-support) to get help the fastest. Head over to [Support](./SUPPORT.md) to learn more.

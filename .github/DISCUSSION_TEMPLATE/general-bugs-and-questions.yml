@@ -1,0 +1,15 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for posting! Before you start, try searching existing discussions and the [GitBook docs](https://gitbook.com/docs). Your question might already have an answer.
+
+        > This forum is for sharing feedback and chatting about GitBook and its features.
+        >
+        > **If you need help with your account or a specific issue**, [contact our support team](https://gitbook.com/docs/help/contact-support). That's the fastest way to get help.
+  - type: textarea
+    attributes:
+      label: Ask a question or describe the problem
+      description: If something isn't working as expected, tell us what you did, what happened, and what you expected to happen.
+    validations:
+      required: true

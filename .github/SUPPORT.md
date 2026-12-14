@@ -1,5 +1,5 @@
 # Support
 
-At GitBook, we handle all support through our dedicated support inbox. We have a stellar technical support team who will get back to you as soon as possible.
+For help with your account or a specific issue, [contact GitBook's support team](https://gitbook.com/docs/help/contact-support). You can send a request from the GitBook app or email [support@gitbook.com](mailto:support@gitbook.com).
 
-To submit a new issue or request, email us at [support@gitbook.com](mailto:support@gitbook.com).
+You can also browse the [GitBook docs](https://gitbook.com/docs) or ask [GitBook Assistant](https://gitbook.com/docs?ask=).
