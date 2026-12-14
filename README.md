@@ -6,24 +6,23 @@
 
 <p align="center">Welcome to GitBook's official community!</p>
 
-We've created this space to collect feedback, feature requests, great ideas, and more! We believe in building GitBook with **you**—and launching this repository allows us to bridge this gap, letting you to participate in shaping the direction and quality of our product while giving our community better visibility into the feedback we receive.
+This is where you can share feedback, request features, and see what's new in GitBook. We build GitBook with **you**, and this space lets you help shape the product while giving you a clear view of the feedback we receive.
 
-This community is separated into different categories, to help us organize discussions between you, our community, and the GitBook team.
+Join the conversation in [GitBook Discussions](https://github.com/orgs/GitbookIO/discussions).
 
-| Category                                                                                                                   | Description                                                             |
-| -------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------- |
-| [Announcements](https://github.com/GitbookIO/community/discussions/categories/announcements)                               | Product updates, releases, and other important news.                    |
-| [Feature Requests](https://github.com/GitbookIO/community/discussions/categories/feature-requests)                         | Feature requests and product ideas.                                     |
-| [New in GitBook](https://github.com/GitbookIO/community/discussions/categories/new-in-gitbook)                             | See what's new in the latest GitBook releases.                          |
-| [Show and Tell](https://github.com/GitbookIO/community/discussions/categories/show-and-tell)                               | Have something to share? Show us here!                                  |
-| [Help](https://github.com/GitbookIO/community/discussions/categories/help)                                                 | Get help from the GitBook team and community, organized by topic below. |
-| ↳ [General bugs and questions](https://github.com/GitbookIO/community/discussions/categories/0-general-bugs-and-questions) | General bugs, questions, and troubleshooting.                           |
-| ↳ [How to](https://github.com/GitbookIO/community/discussions/categories/1-how-to)                                         | How-to guides and best practices.                                       |
-| ↳ [Published content](https://github.com/GitbookIO/community/discussions/categories/2-published-content)                   | Questions about your published documentation.                           |
-| ↳ [Git Sync](https://github.com/GitbookIO/community/discussions/categories/3-git-sync)                                     | Questions about syncing GitBook with Git.                               |
-| ↳ [Open API](https://github.com/GitbookIO/community/discussions/categories/4-open-api)                                     | Questions about OpenAPI and API references.                             |
-| ↳ [Export](https://github.com/GitbookIO/community/discussions/categories/5-export)                                         | Questions about exporting content from GitBook.                         |
+## Where to post
 
-> Looking for something else? Head to [our docs](https://gitbook.com/docs) or try asking [GitBook Assistant](https://gitbook.com/docs?ask=).
->
-> Still stuck? [Send our support team a message](https://gitbook.com/docs/help-center/further-help/how-do-i-contact-support).
+Discussions are organized into categories. Pick the one that fits best, and search for an existing post before you start a new one.
+
+| Category | Use it to |
+| --- | --- |
+| [Announcements](https://github.com/orgs/GitbookIO/discussions/categories/announcements) | Read product updates and important news from the GitBook team. |
+| [Feature Requests](https://github.com/orgs/GitbookIO/discussions/categories/feature-requests) | Share an idea or suggest a new feature. |
+| [General bugs and questions](https://github.com/orgs/GitbookIO/discussions/categories/general-bugs-and-questions) | Ask a question or report something that isn't working as expected. |
+| [New in GitBook](https://github.com/orgs/GitbookIO/discussions/categories/new-in-gitbook) | Catch up on what's new in GitBook, including the weekly roundups, and leave feedback. |
+
+## Find more help
+
+- Browse the [GitBook docs](https://gitbook.com/docs), or ask [GitBook Assistant](https://gitbook.com/docs?ask=).
+- See what we've shipped in the [changelog](https://gitbook.com/docs/changelog).
+- Need help with your account or a specific issue? [Contact our support team](https://gitbook.com/docs/help/contact-support).
